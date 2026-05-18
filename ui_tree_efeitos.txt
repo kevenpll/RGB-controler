@@ -1,0 +1,287 @@
+Control Identifiers:
+
+Dialog - 'Armoury Crate'    (L0, T0, R1552, B832)
+['Dialog', 'Armoury CrateDialog', 'Armoury Crate', 'Dialog0', 'Dialog1', 'Armoury CrateDialog0', 'Armoury CrateDialog1', 'Armoury Crate0', 'Armoury Crate1']
+child_window(title="Armoury Crate", control_type="Window")
+   | 
+   | Dialog - 'Armoury Crate'    (L8, T1, R1544, B33)
+   | ['Dialog2', 'Armoury CrateDialog2', 'Armoury Crate2']
+   | child_window(title="Armoury Crate", auto_id="TitleBar", control_type="Window")
+   |    | 
+   |    | Menu - 'Sistema'    (L0, T0, R0, B0)
+   |    | ['Sistema', 'SistemaMenu', 'Menu', 'Sistema0', 'Sistema1']
+   |    | child_window(title="Sistema", auto_id="SystemMenuBar", control_type="MenuBar")
+   |    |    | 
+   |    |    | MenuItem - 'Sistema'    (L0, T0, R0, B0)
+   |    |    | ['Sistema2', 'SistemaMenuItem', 'MenuItem']
+   |    |    | child_window(title="Sistema", control_type="MenuItem")
+   |    | 
+   |    | Button - 'Minimizar Armoury Crate'    (L1406, T1, R1452, B33)
+   |    | ['Minimizar Armoury CrateButton', 'Minimizar Armoury Crate', 'Button', 'Button0', 'Button1']
+   |    | child_window(title="Minimizar Armoury Crate", auto_id="Minimize", control_type="Button")
+   |    | 
+   |    | Button - 'Maximizar Armoury Crate'    (L1452, T1, R1498, B33)
+   |    | ['Button2', 'Maximizar Armoury Crate', 'Maximizar Armoury CrateButton']
+   |    | child_window(title="Maximizar Armoury Crate", auto_id="Maximize", control_type="Button")
+   |    | 
+   |    | Button - 'Fechar Armoury Crate'    (L1498, T1, R1544, B33)
+   |    | ['Fechar Armoury CrateButton', 'Fechar Armoury Crate', 'Button3']
+   |    | child_window(title="Fechar Armoury Crate", auto_id="Close", control_type="Button")
+   | 
+   | Dialog - 'Armoury Crate'    (L8, T1, R1544, B824)
+   | ['Dialog3', 'Armoury CrateDialog3', 'Armoury Crate3']
+   | child_window(title="Armoury Crate", control_type="Window")
+   |    | 
+   |    | Static - 'Armoury Crate'    (L56, T9, R800, B25)
+   |    | ['Armoury Crate4', 'Static', 'Armoury CrateStatic', 'Static0', 'Static1']
+   |    | child_window(title="Armoury Crate", auto_id="AppTitleTextBlock", control_type="Text")
+   |    | 
+   |    | Custom - 'Main Navigation View'    (L8, T33, R1544, B824)
+   |    | ['Custom', 'Main Navigation ViewCustom', 'Main Navigation View', 'Main Navigation View0', 'Main Navigation View1']
+   |    | child_window(title="Main Navigation View", auto_id="navView", control_type="Custom")
+   |    |    | 
+   |    |    | Dialog - ''    (L8, T33, R256, B824)
+   |    |    | ['Dialog4', 'Armoury CrateDialog4']
+   |    |    | child_window(auto_id="PaneRoot", control_type="Window")
+   |    |    |    | 
+   |    |    |    | Button - 'Fechar Navegação'    (L8, T33, R255, B81)
+   |    |    |    | ['Fechar NavegaçãoButton', 'Fechar Navegação', 'Button4']
+   |    |    |    | child_window(title="Fechar Navegação", auto_id="TogglePaneButton", control_type="Button")
+   |    |    |    | 
+   |    |    |    | GroupBox - 'Main Navigation View'    (L8, T81, R255, B567)
+   |    |    |    | ['GroupBox', 'Main Navigation View2', 'Main Navigation ViewGroupBox', 'GroupBox0', 'GroupBox1']
+   |    |    |    | child_window(title="Main Navigation View", auto_id="MenuItemsHost", control_type="Group")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Painel de controlo'    (L8, T81, R255, B123)
+   |    |    |    |    | ['ListItem', 'Painel de controlo', 'Painel de controloListItem', 'ListItem0', 'ListItem1']
+   |    |    |    |    | child_window(title="Painel de controlo", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Dispositivos'    (L8, T123, R255, B165)
+   |    |    |    |    | ['DispositivosListItem', 'ListItem2', 'Dispositivos']
+   |    |    |    |    | child_window(title="Dispositivos", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | Static - 'Ambiente de demonstração'    (L18, T174, R255, B193)
+   |    |    |    |    | ['Ambiente de demonstraçãoStatic', 'Ambiente de demonstração', 'Static2']
+   |    |    |    |    | child_window(title="Ambiente de demonstração", auto_id="HeaderText", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Aura Sync'    (L8, T201, R255, B243)
+   |    |    |    |    | ['Aura SyncListItem', 'ListItem3', 'Aura Sync', 'Aura Sync0', 'Aura Sync1']
+   |    |    |    |    | child_window(title="Aura Sync", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | Static - 'Assistente'    (L18, T252, R255, B271)
+   |    |    |    |    | ['Assistente', 'Static3', 'AssistenteStatic']
+   |    |    |    |    | child_window(title="Assistente", auto_id="HeaderText", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Macros'    (L8, T279, R255, B321)
+   |    |    |    |    | ['ListItem4', 'Macros', 'MacrosListItem']
+   |    |    |    |    | child_window(title="Macros", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Perfil de cenário'    (L8, T321, R255, B363)
+   |    |    |    |    | ['Perfil de cenário', 'ListItem5', 'Perfil de cenárioListItem']
+   |    |    |    |    | child_window(title="Perfil de cenário", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Biblioteca de jogos'    (L8, T363, R255, B405)
+   |    |    |    |    | ['ListItem6', 'Biblioteca de jogosListItem', 'Biblioteca de jogos']
+   |    |    |    |    | child_window(title="Biblioteca de jogos", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Ferramentas'    (L8, T405, R255, B447)
+   |    |    |    |    | ['ListItem7', 'Ferramentas', 'FerramentasListItem']
+   |    |    |    |    | child_window(title="Ferramentas", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | Static - 'Conteúdos'    (L18, T456, R218, B475)
+   |    |    |    |    | ['ConteúdosStatic', 'Static4', 'Conteúdos']
+   |    |    |    |    | child_window(title="Conteúdos", auto_id="HeaderText", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | Button - 'Instalar conteúdos'    (L218, T453, R242, B477)
+   |    |    |    |    | ['Instalar conteúdos', 'Instalar conteúdosButton', 'Button5']
+   |    |    |    |    | child_window(title="Instalar conteúdos", control_type="Button")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Plataforma de conteúdos'    (L8, T483, R255, B525)
+   |    |    |    |    | ['ListItem8', 'Plataforma de conteúdosListItem', 'Plataforma de conteúdos']
+   |    |    |    |    | child_window(title="Plataforma de conteúdos", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Promoção'    (L8, T525, R255, B567)
+   |    |    |    |    | ['PromoçãoListItem', 'ListItem9', 'Promoção']
+   |    |    |    |    | child_window(title="Promoção", control_type="ListItem")
+   |    |    |    | 
+   |    |    |    | GroupBox - 'Footer Menu Items Host'    (L8, T644, R255, B788)
+   |    |    |    | ['GroupBox2', 'Footer Menu Items HostGroupBox', 'Footer Menu Items Host']
+   |    |    |    | child_window(title="Footer Menu Items Host", auto_id="FooterMenuItemsHost", control_type="Group")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Biblioteca de funcionalidades'    (L8, T662, R255, B704)
+   |    |    |    |    | ['ListItem10', 'Biblioteca\xa0de\xa0funcionalidades', 'Biblioteca\xa0de\xa0funcionalidadesListItem']
+   |    |    |    |    | child_window(title="Biblioteca de funcionalidades", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Centro de utilizadores'    (L8, T704, R255, B746)
+   |    |    |    |    | ['ListItem11', 'Centro de utilizadores', 'Centro de utilizadoresListItem']
+   |    |    |    |    | child_window(title="Centro de utilizadores", control_type="ListItem")
+   |    |    |    |    | 
+   |    |    |    |    | ListItem - 'Definições'    (L8, T746, R255, B788)
+   |    |    |    |    | ['Definições', 'ListItem12', 'DefiniçõesListItem']
+   |    |    |    |    | child_window(title="Definições", control_type="ListItem")
+   |    |    | 
+   |    |    | Static - 'Aura Sync'    (L288, T49, R1372, B81)
+   |    |    | ['Aura SyncStatic', 'Static5', 'Aura Sync2']
+   |    |    | child_window(title="Aura Sync", control_type="Text")
+   |    |    | 
+   |    |    | TabItem - 'Sinc. dispositivos'    (L288, T121, R484, B169)
+   |    |    | ['Sinc. dispositivos', 'TabItem', 'Sinc. dispositivosTabItem', 'TabItem0', 'TabItem1']
+   |    |    | child_window(title="Sinc. dispositivos", control_type="TabItem")
+   |    |    | 
+   |    |    | TabItem - 'Efeitos Aura'    (L484, T121, R680, B169)
+   |    |    | ['Efeitos Aura', 'Efeitos AuraTabItem', 'TabItem2']
+   |    |    | child_window(title="Efeitos Aura", control_type="TabItem")
+   |    |    | 
+   |    |    | TabItem - 'Iluminação IA Aura'    (L680, T121, R876, B169)
+   |    |    | ['Iluminação IA Aura', 'TabItem3', 'Iluminação IA AuraTabItem', 'Iluminação IA Aura0', 'Iluminação IA Aura1']
+   |    |    | child_window(title="Iluminação IA Aura", control_type="TabItem")
+   |    |    | 
+   |    |    | Pane - ''    (L288, T169, R1512, B824)
+   |    |    | ['Ambiente de demonstraçãoPane', 'Pane', 'Pane0', 'Pane1']
+   |    |    | child_window(auto_id="GridScrollViewer", control_type="Pane")
+   |    |    |    | 
+   |    |    |    | Static - 'Efeitos básicos'    (L356, T194, R463, B216)
+   |    |    |    | ['Efeitos básicos', 'Efeitos básicosStatic', 'Static6']
+   |    |    |    | child_window(title="Efeitos básicos", control_type="Text")
+   |    |    |    | 
+   |    |    |    | Pane - ''    (L288, T236, R1034, B526)
+   |    |    |    | ['Efeitos básicosPane', 'AssistentePane', 'Pane2']
+   |    |    |    | child_window(auto_id="BasicScroll", control_type="Pane")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Estático'    (L294, T236, R394, B343)
+   |    |    |    |    | ['RadioButton', 'EstáticoRadioButton', 'Estático', 'Estático0', 'Estático1', 'RadioButton0', 'RadioButton1']
+   |    |    |    |    | child_window(title="Estático", auto_id="StaticBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Estático'    (L294, T324, R394, B343)
+   |    |    |    |    |    | ['Estático2', 'EstáticoStatic', 'Static7']
+   |    |    |    |    |    | child_window(title="Estático", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Intermitente'    (L414, T236, R514, B343)
+   |    |    |    |    | ['RadioButton2', 'Intermitente', 'IntermitenteRadioButton', 'Intermitente0', 'Intermitente1']
+   |    |    |    |    | child_window(title="Intermitente", auto_id="BreathBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Intermitente'    (L414, T324, R514, B343)
+   |    |    |    |    |    | ['Intermitente2', 'IntermitenteStatic', 'Static8']
+   |    |    |    |    |    | child_window(title="Intermitente", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Estroboscópio'    (L534, T236, R634, B343)
+   |    |    |    |    | ['Estroboscópio', 'RadioButton3', 'EstroboscópioRadioButton', 'Estroboscópio0', 'Estroboscópio1']
+   |    |    |    |    | child_window(title="Estroboscópio", auto_id="StrobingBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Estroboscópio'    (L534, T324, R634, B343)
+   |    |    |    |    |    | ['Estroboscópio2', 'EstroboscópioStatic', 'Static9']
+   |    |    |    |    |    | child_window(title="Estroboscópio", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Ciclo de cor'    (L654, T236, R754, B343)
+   |    |    |    |    | ['RadioButton4', 'Ciclo de corRadioButton', 'Ciclo de cor', 'Ciclo de cor0', 'Ciclo de cor1']
+   |    |    |    |    | child_window(title="Ciclo de cor", auto_id="ColorCycleBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Ciclo de cor'    (L654, T324, R754, B343)
+   |    |    |    |    |    | ['Ciclo de corStatic', 'Ciclo de cor2', 'Static10']
+   |    |    |    |    |    | child_window(title="Ciclo de cor", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Arco-íris'    (L774, T236, R874, B343)
+   |    |    |    |    | ['Arco-írisRadioButton', 'Arco-íris', 'RadioButton5', 'Arco-íris0', 'Arco-íris1']
+   |    |    |    |    | child_window(title="Arco-íris", auto_id="RainbowBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Arco-íris'    (L774, T324, R874, B343)
+   |    |    |    |    |    | ['Arco-íris2', 'Arco-írisStatic', 'Static11']
+   |    |    |    |    |    | child_window(title="Arco-íris", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Noite estrelada'    (L894, T236, R994, B343)
+   |    |    |    |    | ['RadioButton6', 'Noite estrelada', 'Noite estreladaRadioButton', 'Noite estrelada0', 'Noite estrelada1']
+   |    |    |    |    | child_window(title="Noite estrelada", auto_id="StarryNightBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Noite estrelada'    (L894, T324, R994, B343)
+   |    |    |    |    |    | ['Noite estrelada2', 'Noite estreladaStatic', 'Static12']
+   |    |    |    |    |    | child_window(title="Noite estrelada", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Música'    (L294, T392, R394, B499)
+   |    |    |    |    | ['RadioButton7', 'MúsicaRadioButton', 'Música', 'Música0', 'Música1']
+   |    |    |    |    | child_window(title="Música", auto_id="NewMusicBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Música'    (L294, T480, R394, B499)
+   |    |    |    |    |    | ['MúsicaStatic', 'Static13', 'Música2']
+   |    |    |    |    |    | child_window(title="Música", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Smart'    (L414, T392, R514, B499)
+   |    |    |    |    | ['RadioButton8', 'SmartRadioButton', 'Smart', 'Smart0', 'Smart1']
+   |    |    |    |    | child_window(title="Smart", auto_id="SmartBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Smart'    (L414, T480, R514, B499)
+   |    |    |    |    |    | ['Static14', 'SmartStatic', 'Smart2']
+   |    |    |    |    |    | child_window(title="Smart", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Cor adaptável'    (L534, T392, R634, B499)
+   |    |    |    |    | ['Cor adaptável', 'RadioButton9', 'Cor adaptávelRadioButton', 'Cor adaptável0', 'Cor adaptável1']
+   |    |    |    |    | child_window(title="Cor adaptável", auto_id="ScreenExtensionBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Cor adaptável'    (L534, T480, R634, B499)
+   |    |    |    |    |    | ['Cor adaptável2', 'Static15', 'Cor adaptávelStatic']
+   |    |    |    |    |    | child_window(title="Cor adaptável", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Escuro (Desativado)'    (L654, T392, R754, B499)
+   |    |    |    |    | ['RadioButton10', 'Escuro (Desativado)RadioButton', 'Escuro (Desativado)', 'Escuro (Desativado)0', 'Escuro (Desativado)1']
+   |    |    |    |    | child_window(title="Escuro (Desativado)", auto_id="DarkBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Escuro (Desativado)'    (L654, T480, R754, B499)
+   |    |    |    |    |    | ['Escuro (Desativado)Static', 'Escuro (Desativado)2', 'Static16', 'Escuro (Desativado)Static0', 'Escuro (Desativado)Static1']
+   |    |    |    |    |    | child_window(title="Escuro (Desativado)", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | RadioButton - 'Iluminação IA Aura'    (L774, T392, R874, B499)
+   |    |    |    |    | ['Iluminação IA Aura2', 'RadioButton11', 'Iluminação IA AuraRadioButton']
+   |    |    |    |    | child_window(title="Iluminação IA Aura", auto_id="AILightingBtn", control_type="RadioButton")
+   |    |    |    |    |    | 
+   |    |    |    |    |    | Static - 'Iluminação IA Aura'    (L774, T480, R874, B499)
+   |    |    |    |    |    | ['Iluminação IA Aura3', 'Iluminação IA AuraStatic', 'Static17']
+   |    |    |    |    |    | child_window(title="Iluminação IA Aura", control_type="Text")
+   |    |    |    | 
+   |    |    |    | Button - 'Repor predef.'    (L1334, T189, R1486, B221)
+   |    |    |    | ['Button6', 'Repor predef.', 'Repor predef.Button']
+   |    |    |    | child_window(title="Repor predef.", auto_id="Reset", control_type="Button")
+   |    |    |    | 
+   |    |    |    | Static - 'Escuro (Desativado)'    (L1134, T256, R1463, B278)
+   |    |    |    | ['Escuro (Desativado)Static2', 'Escuro (Desativado)3', 'Static18']
+   |    |    |    | child_window(title="Escuro (Desativado)", auto_id="EffectName", control_type="Text")
+   |    |    |    | 
+   |    |    |    | Static - 'Quando definido para Escuro (Desativado), os efeitos de iluminação de todos os dispositivos sincronizados através do Aura Sync serão desativados.'    (L1128, T425, R1468, B521)
+   |    |    |    | ['Quando definido para Escuro (Desativado), os efeitos de iluminação de todos os dispositivos sincronizados através do Aura Sync serão desativados.', 'Static19', 'Quando definido para Escuro (Desativado), os efeitos de iluminação de todos os dispositivos sincronizados através do Aura Sync serão desativados.Static']
+   |    |    |    | child_window(title="Quando definido para Escuro (Desativado), os efeitos de iluminação de todos os dispositivos sincronizados através do Aura Sync serão desativados.", auto_id="DarkSettingsItems", control_type="Text")
+   |    |    |    | 
+   |    |    |    | Pane - ''    (L1134, T290, R1486, B712)
+   |    |    |    | ['Quando definido para Escuro (Desativado), os efeitos de iluminação de todos os dispositivos sincronizados através do Aura Sync serão desativados.Pane', 'Escuro (Desativado)Pane', 'Pane3']
+   |    |    |    | 
+   |    |    |    | Static - 'Ef. avançados'    (L356, T546, R456, B568)
+   |    |    |    | ['Ef. avançados', 'Static20', 'Ef. avançadosStatic']
+   |    |    |    | child_window(title="Ef. avançados", control_type="Text")
+   |    |    |    | 
+   |    |    |    | ComboBox - 'Aura Creator File'    (L422, T591, R726, B623)
+   |    |    |    | ['Aura Creator File', 'Aura Creator FileComboBox', 'ComboBox']
+   |    |    |    | child_window(title="Aura Creator File", auto_id="FileListButton", control_type="ComboBox")
+   |    |    |    | 
+   |    |    |    | Button - 'Aura Creator'    (L858, T591, R1010, B623)
+   |    |    |    | ['Button7', 'Aura Creator', 'Aura CreatorButton']
+   |    |    |    | child_window(title="Aura Creator", auto_id="CreatorBtn", control_type="Button")
+   |    |    |    | 
+   |    |    |    | Static - 'Utilize o Aura Creator para criar efeitos de iluminação exclusivos entre dispositivos sincronizados.'    (L422, T641, R726, B697)
+   |    |    |    | ['Utilize o Aura Creator para criar efeitos de iluminação exclusivos entre dispositivos sincronizados.', 'Static21', 'Utilize o Aura Creator para criar efeitos de iluminação exclusivos entre dispositivos sincronizados.Static']
+   |    |    |    | child_window(title="Utilize o Aura Creator para criar efeitos de iluminação exclusivos entre dispositivos sincronizados.", auto_id="AURACreatorSup", control_type="Text")
+   |    |    |    | 
+   |    |    |    | GroupBox - ''    (L312, T768, R1486, B824)
+   |    |    |    | ['GroupBox3', 'Utilize o Aura Creator para criar efeitos de iluminação exclusivos entre dispositivos sincronizados.GroupBox', 'Efeitos ilum. jogoGroupBox']
+   |    |    |    | child_window(auto_id="InGamePanel", control_type="Group")
+   |    |    |    |    | 
+   |    |    |    |    | Static - 'Efeitos ilum. jogo'    (L348, T795, R1158, B817)
+   |    |    |    |    | ['Efeitos ilum. jogo', 'Efeitos ilum. jogoStatic', 'Static22', 'Efeitos ilum. jogo0', 'Efeitos ilum. jogo1']
+   |    |    |    |    | child_window(title="Efeitos ilum. jogo", auto_id="InGameText", control_type="Text")
+   |    |    |    |    | 
+   |    |    |    |    | Button - 'Lista de jogos'    (L1158, T796, R1282, B816)
+   |    |    |    |    | ['Lista de jogosButton', 'Lista de jogos', 'Button8']
+   |    |    |    |    | child_window(title="Lista de jogos", auto_id="GameListBtn", control_type="Button")
+   |    |    |    |    | 
+   |    |    |    |    | Button - 'Efeitos ilum. jogo'    (L1318, T786, R1390, B824)
+   |    |    |    |    | ['Efeitos ilum. jogo2', 'Efeitos ilum. jogoButton', 'Button9']
+   |    |    |    |    | child_window(title="Efeitos ilum. jogo", auto_id="InGameToggleSwitch", control_type="Button")
+   | 
+   | Pane - ''    (L8, T33, R1544, B824)
+   | ['Armoury CratePane', 'Pane4']

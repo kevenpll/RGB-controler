@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>RGB Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0f0f13">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>AURA <span>SYNC</span></h1>
+            <div id="status-badge" class="status-badge connected">
+                <span class="dot"></span>
+                <span class="text">Servidor Online</span>
+            </div>
+        </header>
+
+        <section class="control-section">
+            <h2 class="section-title">Iluminação</h2>
+            <div class="button-grid">
+                <button id="btn-ligar" class="mode-btn">
+                    <span class="icon">🌈</span>
+                    <span class="label">Arco-íris</span>
+                </button>
+                <button id="btn-desligar" class="mode-btn">
+                    <span class="icon">🌙</span>
+                    <span class="label">Escuro</span>
+                </button>
+            </div>
+        </section>
+        
+        <section class="control-section">
+            <h2 class="section-title">Display</h2>
+            <div class="button-grid">
+                <button id="btn-monitor" class="mode-btn">
+                    <span class="icon">💻</span>
+                    <span class="label">Monitor</span>
+                </button>
+                <button id="btn-tv" class="mode-btn">
+                    <span class="icon">📺</span>
+                    <span class="label">TV</span>
+                </button>
+            </div>
+        </section>
+        
+        <div style="flex-grow: 1;"></div>
+        
+        <p class="hint-text">O Armoury Crate piscará durante a troca. Mantenha ele na aba Efeitos Aura.</p>
+        
+        <footer>
+            <p>PYTHON AUTOMATION</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
