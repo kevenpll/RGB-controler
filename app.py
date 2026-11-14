@@ -5,44 +5,90 @@ import pystray
 from PIL import Image, ImageDraw
 import subprocess
 import time
-from pywinauto import Application
 
 app = Flask(__name__)
 
 current_mode = 'Desligado'
 tray_icon = None
+_pywinauto_app = None
+_pywinauto_lock = threading.Lock()
+
+def get_pywinauto_app():
+    global _pywinauto_app
+    if _pywinauto_app is None:
+        with _pywinauto_lock:
+            if _pywinauto_app is None:
+                from pywinauto import Application
+                _pywinauto_app = Application
+    return _pywinauto_app
+
+def preload_pywinauto():
+    """Pré-carrega o pywinauto em segundo plano para não atrasar a inicialização inicial."""
+    try:
+        get_pywinauto_app()
+    except Exception as e:
+        print(f"Aviso no pré-carregamento do pywinauto: {e}")
 
 def click_armoury_crate(mode_name):
     try:
-        # Abre ou traz o Armoury Crate para a frente
-        subprocess.Popen('explorer shell:AppsFolder\\B9ECED6F.ArmouryCrate_qmba6cd70vzyy!App')
-        time.sleep(3) # Tempo GARANTIDO para a janela do UWP abrir
+        Application = get_pywinauto_app()
+        app_ac = None
+        dlg = None
         
-        # Conecta à janela
-        app_ac = Application(backend="uia").connect(title_re=".*Armoury Crate.*", timeout=10)
-        dlg = app_ac.top_window()
+        # 1. Tenta conectar imediatamente caso o Armoury Crate já esteja aberto
+        try:
+            app_ac = Application(backend="uia").connect(title_re=".*Armoury Crate.*", timeout=0.5)
+            dlg = app_ac.top_window()
+            if not dlg.exists():
+                dlg = None
+        except Exception:
+            dlg = None
+            
+        # 2. Se não estiver aberto, abre e faz polling dinâmico rápido
+        if dlg is None:
+            subprocess.Popen('explorer shell:AppsFolder\\B9ECED6F.ArmouryCrate_qmba6cd70vzyy!App')
+            start_wait = time.time()
+            while time.time() - start_wait < 8:
+                try:
+                    app_ac = Application(backend="uia").connect(title_re=".*Armoury Crate.*", timeout=0.4)
+                    dlg = app_ac.top_window()
+                    if dlg.exists():
+                        break
+                except Exception:
+                    time.sleep(0.2)
+        
+        if not dlg:
+            return False, "Janela do Armoury Crate não encontrada."
+            
         dlg.set_focus()
-        time.sleep(1) # Tempo GARANTIDO para a UI renderizar na tela
         
-        # Clica na aba 'Efeitos Aura'
+        # 3. Clica na aba 'Efeitos Aura' se existir
         try:
             tab_efeitos = dlg.child_window(title="Efeitos Aura", control_type="TabItem")
-            if tab_efeitos.exists(timeout=2):
+            if tab_efeitos.exists(timeout=0.6):
                 tab_efeitos.click_input()
-                time.sleep(1.5) # Espera carregar os botões de cor
-        except Exception as e:
-            pass # Continua se já estiver na aba
+        except Exception:
+            pass
         
-        # Procura o botão baseado no modo
+        # 4. Procura o botão baseado no modo
         btn = None
         if mode_name == 'Arco-íris':
             btn = dlg.child_window(auto_id="RainbowBtn", control_type="RadioButton")
         elif mode_name == 'Desligado':
             btn = dlg.child_window(auto_id="DarkBtn", control_type="RadioButton")
         
-        if btn and btn.exists(timeout=3):
+        # Espera ativa e rápida pelo botão (evita sleeps cegos desnecessários)
+        found = False
+        start_btn = time.time()
+        while time.time() - start_btn < 3.5:
+            if btn and btn.exists(timeout=0.3):
+                found = True
+                break
+            time.sleep(0.15)
+            
+        if found:
             btn.click_input()
-            time.sleep(0.5)
+            time.sleep(0.3)
             dlg.close() # Fecha em vez de minimizar
             return True, "Sucesso"
         else:
@@ -161,6 +207,13 @@ def setup_tray():
     tray_icon.run()
 
 if __name__ == '__main__':
+    # 1. Inicia o Flask em background imediatamente
     flask_thread = threading.Thread(target=run_flask, daemon=True)
     flask_thread.start()
+    
+    # 2. Pré-carrega o pywinauto em background para não travar a inicialização
+    preload_thread = threading.Thread(target=preload_pywinauto, daemon=True)
+    preload_thread.start()
+    
+    # 3. Abre o ícone na bandeja instantaneamente
     setup_tray()

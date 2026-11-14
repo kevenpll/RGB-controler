@@ -46,5 +46,6 @@ Este é um projeto em Python com interface web Flask e ícone na bandeja do sist
 - `app.py`: Código principal contendo o servidor Flask, a lógica de automação e o ícone de bandeja.
 - `templates/index.html`: Página principal da interface web.
 - `static/`: Contém os arquivos de estilo (`style.css`) e scripts front-end (`script.js`).
+- `instalar_inicializacao.bat`: Utilitário para configurar a inicialização automática com o Windows e remover o delay padrão do sistema.
 - `remover_inicializacao.bat`: Utilitário para remover a inicialização automática do Windows.
 - `requirements.txt`: Lista de dependências.
